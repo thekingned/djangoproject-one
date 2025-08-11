@@ -1,0 +1,23 @@
+# Python artifacts
+*.pyc
+__pycache__/
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# Git and version control
+.git/
+.gitignore
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Django static/media files (optional)
+staticfiles/
+media/
